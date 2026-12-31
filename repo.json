@@ -1,0 +1,8 @@
+{
+  "name": "My Cloudstream Repo",
+  "description": "My personal Cloudstream extensions",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://KIRATBOSS.github.io/MyCloudstreamRepo/plugins.json"
+  ]
+}
