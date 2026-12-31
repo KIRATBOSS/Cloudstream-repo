@@ -1,8 +1,0 @@
-{
-  "name": "My Cloudstream Repo",
-  "description": "My personal Cloudstream extensions",
-  "manifestVersion": 1,
-  "pluginLists": [
-    "https://YOUR-USERNAME.github.io/MyCloudstreamRepo/plugins.json"
-  ]
-}
